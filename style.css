@@ -1,0 +1,557 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600&display=swap');
+
+/* ------------------------- Global Styles ------------------------- */
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+html {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(to right, rgb(0, 0, 0), rgb(15, 15, 15));
+    color: white;
+}
+
+/* ------------------------- Navigation ------------------------- */
+nav {
+    width: 100%;
+    height: 10vh;
+    position: sticky;
+    top: 0;
+    background: transparent;
+    z-index: 999;
+}
+
+.nav-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 2rem;
+    font-weight: bolder;
+}
+
+.logo span {
+    color: rgb(8, 177, 244);
+    text-shadow: 0 0 10px skyblue;
+}
+
+.hamburg, .cancel {
+    cursor: pointer;
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    color: white;
+    font-size: 2rem;
+    display: none;
+}
+
+.nav-container .links {
+    display: flex;
+    gap: 3rem;
+    align-items: center;
+}
+
+.nav-container .links a {
+    position: relative;
+    font-size: 1.2rem;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s linear;
+}
+
+.nav-container .links a::before {
+    position: absolute;
+    content: "";
+    bottom: -3px;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    background-color: rgb(15, 177, 241);
+    transition: 0.2s linear;
+}
+
+.nav-container .links a:hover::before {
+    width: 100%;
+}
+
+.nav-container .contact-btn {
+    background-color: transparent;
+    padding: 5px 20px;
+    border-radius: 20px;
+    border: 2px solid rgb(25, 179, 240);
+    transition: 0.3s linear;
+}
+
+.nav-container .contact-btn a {
+    color: white;
+    transition: 0.3s linear;
+}
+
+.nav-container .contact-btn:hover {
+    background-color: rgb(26, 177, 237);
+}
+
+.nav-container .contact-btn:hover a {
+    color: black;
+}
+
+.nav-container .links a:hover {
+    color: rgb(27, 181, 243);
+}
+.download-btn {
+    display: inline-block;
+    padding: 12px 30px;          /* button size */
+    background-color: rgb(32, 176, 232);
+    color: black;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;       /* remove underline */
+    transition: 0.3s ease;
+    text-align: center;
+}
+
+.download-btn:hover {
+    background-color: transparent;
+    color: white;
+    border: 2px solid rgb(32, 176, 232);
+    transform: scale(1.1);
+    cursor: pointer;
+    box-shadow: 0 0 10px rgb(32, 176, 232);
+}
+
+
+/* ------------------------- Dropdown ------------------------- */
+.dropdown {
+    z-index: 100;
+    position: absolute;
+    top: 0;
+    transform: translateY(-500px);
+    width: 100%;
+    backdrop-filter: brightness(40%) blur(3px);
+    box-shadow: 0 0 20px black;
+    transition: 0.3s ease-in-out;
+}
+
+.dropdown .links a {
+    color: white;
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    padding: 15px 0;
+    align-items: center;
+    transition: 0.2s linear;
+}
+
+.dropdown .links a:hover {
+    background-color: rgb(35, 180, 237);
+    color: black;
+}
+
+/* ------------------------- Hero Section ------------------------- */
+section {
+    width: 100%;
+    min-height: 90vh;
+}
+
+.main-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.main-container .image {
+    z-index: -1;
+    width: 45%;
+}
+
+.main-container .image img {
+    width: 100%;
+}
+
+.main-container .content {
+    color: white;
+    width: 40%;
+    min-height: 100px;
+}
+
+.content h1 {
+    font-size: clamp(1.5rem, 2rem + 2vw, 3rem);
+}
+
+.content h1 span {
+    color: rgb(37, 178, 234);
+    text-shadow: 0 0 10px rgb(25, 180, 241);
+}
+
+/* ------------------------- Typewriter Animation ------------------------- */
+.typewriter {
+    position: relative;
+    font-weight: 600;
+    font-size: clamp(1.2rem, 1.5rem + 1vw, 2rem);
+    margin: 10px 0;
+}
+
+.typewriter span {
+    color: rgb(28, 175, 233);
+    text-shadow: 0 0 5px rgb(28, 175, 234);
+    position: relative;
+}
+
+.typewriter span::before {
+    content: "Student";
+    animation: words 8s infinite;
+}
+
+.typewriter span::after {
+    content: "";
+    position: absolute;
+    right: -5px;
+    width: 3px;
+    height: 100%;
+    background: rgb(29, 177, 236);
+    animation: cursor 0.6s linear infinite;
+}
+
+@keyframes cursor {
+    to {
+        background: transparent;
+    }
+}
+
+@keyframes words {
+    0%, 49% {
+        content: "Student";
+    }
+    50%, 100% {
+        content: "Aspiring Software Developer";
+    }
+}
+
+/* ------------------------- Content ------------------------- */
+.content p {
+    font-size: 1rem;
+    margin: 15px 0;
+    line-height: 1.6;
+}
+
+/* ------------------------- Social Links ------------------------- */
+.social-links i {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 3rem;
+    height: 3rem;
+    border: 0.2rem solid rgb(36, 184, 243);
+    border-radius: 50%;
+    color: rgb(31, 179, 238);
+    margin: 5px 10px;
+    font-size: 1.5rem;
+    transition: 0.3s linear;
+}
+
+.social-links i:hover {
+    transform: scale(1.2);
+    color: black;
+    background-color: rgb(39, 178, 233);
+    filter: drop-shadow(0 0 10px rgb(36, 177, 232));
+}
+
+/* ------------------------- Button ------------------------- */
+.content button {
+    width: 40%;
+    height: 6vh;
+    margin: 30px 0;
+    background-color: rgb(32, 176, 232);
+    color: black;
+    border: none;
+    font-size: 1rem;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s linear;
+}
+
+.content button:hover {
+    transform: scale(1.1);
+    color: rgb(41, 182, 237);
+    border: 2px solid rgb(36, 176, 231);
+    background-color: transparent;
+    box-shadow: 0 0 40px rgb(32, 174, 230);
+}
+
+/* ------------------------- About Section ------------------------- */
+#about {
+    padding: 80px 0;
+    color: white;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.about-col-1 {
+    flex-basis: 35%;
+}
+
+.about-col-1 img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.about-col-2 {
+    flex-basis: 60%;
+}
+
+.sub-title {
+    font-size: 2rem;
+    font-weight: 600;
+    color: rgb(31, 176, 233);
+    margin-bottom: 20px;
+}
+
+/* ------------------------- Education Section ------------------------- */
+#education {
+    background-color: black;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.edu-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.edu-box {
+    background: #111;
+    border: 2px solid rgb(32, 176, 233);
+    border-radius: 10px;
+    width: 280px;
+    padding: 25px;
+    transition: 0.3s linear;
+    color: white;
+}
+
+.edu-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(33, 179, 237, 0.5);
+}
+
+/* ------------------------- Skills Section ------------------------- */
+#skills {
+    background-color: black;
+    padding: 80px 0;
+    text-align: center;
+}
+.skills-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+.skill img {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.skills-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+
+.skills-row .skill {
+    background: #111;
+    border: 2px solid rgb(41, 188, 246);
+    border-radius: 10px;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: white;
+    text-align: center;
+    transition: 0.3s linear;
+    box-sizing: border-box;
+}
+
+.skills-row .skill:hover {
+    background-color: rgb(34, 178, 235);
+    color: black;
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(28, 177, 236, 0.6);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .skills-row {
+        flex-wrap: wrap;
+    }
+
+    .skills-row .skill {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+/* ------------------------- Contact Section ------------------------- */
+#contact {
+    padding: 80px 20px;
+    background-color: black;
+    color: white;
+}
+
+.contact-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.contact-left h2 {
+    color: rgb(33, 179, 237);
+    margin-bottom: 15px;
+}
+
+.contact-left p {
+    margin: 10px 0;
+    font-size: 1rem;
+}
+
+.contact-left i {
+    margin-right: 10px;
+    color: rgb(27, 173, 231);
+}
+
+.contact-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-right input,
+.contact-right textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.contact-right input:focus,
+.contact-right textarea:focus {
+    border-color: rgb(29, 179, 239);
+}
+
+.contact-right button {
+    padding: 10px 20px;
+    border: none;
+    background: rgb(27, 174, 232);
+    color: black;
+    border-radius: 30px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-right button:hover {
+    background: transparent;
+    color: rgb(28, 171, 227);
+    border: 2px solid rgb(23, 175, 236);
+}
+
+/* ------------------------- Footer ------------------------- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(27, 172, 230);
+    color: black;
+    font-size: 0.9rem;
+}
+
+/* ------------------------- Responsive ------------------------- */
+@media (max-width: 884px) {
+    body {
+        overflow-y: visible;
+    }
+
+    nav .logo {
+        position: absolute;
+        top: 16px;
+        left: 15px;
+        font-size: 1.5rem;
+    }
+
+    .main-container {
+        flex-direction: column;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .nav-container .links {
+        display: none;
+    }
+
+    .hamburg, .cancel {
+        display: block;
+    }
+
+    .main-container .content {
+        width: 90%;
+    }
+
+    .social-links i {
+        width: 2.5rem;
+        height: 2.5rem;
+        font-size: 1.3rem;
+    }
+
+    .cancel {
+        color: white;
+    }
+
+    .main-container .image {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    #about .row {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .about-col-1, .about-col-2 {
+        flex-basis: 100%;
+        text-align: center;
+    }
+
+    .edu-row, .skills-container, .contact-row {
+        flex-direction: column;
+        align-items: center;
+    }
+}

@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Pooja Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Pooja</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="#home">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="#about">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="#education">Education</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="#skills">Skills</a></div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a href="#contact">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+
+        <!-- Dropdown for mobile -->
+        <div class="dropdown">
+            <div class="links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="main-container">
+            <div class="image" data-aos="zoom-in-right" data-aos-duration="2500">
+                <img src="u4,png.png" alt="Profile Picture">
+            </div>
+            <div class="content">
+                <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">
+                    Hey I'm <span>Pooja</span>
+                </h1>
+                <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">
+                    I'm a <span></span>
+                </div>
+                <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000">
+                    A passionate developer eager to build creative digital solutions.
+                    Dedicated to learning, coding, and improving technology for a better future.
+                </p>
+                <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+                    <a href="https://github.com/" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+                <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1300">
+                    <a href="Pooja_CV.pdf" download class="download-btn">Download Resume</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1" data-aos="fade-right" data-aos-duration="1000">
+                    <img src="u4,png.png" alt="About Image">
+                </div>
+                <div class="about-col-2" data-aos="fade-left" data-aos-duration="1000">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>
+                        A motivated and detail-oriented postgraduate student in Computer Applications.<br>
+                        Passionate about app development, artificial intelligence, and emerging technologies.<br>
+                        Skilled in Java, Firebase, and front-end development using XML and HTML.<br>
+                        Committed to continuous learning and developing innovative digital solutions.<br>
+                        Experienced in handling academic and real-world tech projects with dedication.<br>
+                        Aspires to contribute to impactful software that enhances everyday life.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <div class="container">
+            <h1 class="sub-title" data-aos="fade-up" data-aos-duration="1000">Education</h1>
+            <div class="edu-row">
+                <div class="edu-box" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="100">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <h2>Master of Computer Applications (MCA)</h2>
+                    <p>Presidency University, Bengaluru</p>
+                    <span>2025 – Present</span>
+                </div>
+
+                <div class="edu-box" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="200">
+                    <i class="fa-solid fa-user-graduate"></i>
+                    <h2>Bachelor of Computer Applications (BCA)</h2>
+                    <p>Lal Bahadur Arts, Science And S B Solabanna Shetty Commerce College Sagar, Kuvempu University</p>
+                    <span>2022 – 2025</span>
+                </div>
+
+                <div class="edu-box" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="300">
+                    <i class="fa-solid fa-school"></i>
+                    <h2>Pre-University Education</h2>
+                    <p>Government PU College, Sagar</p>
+                    <span>2020 – 2022</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Skills Section -->
+<section id="skills">
+    <div class="container">
+        <h1 class="sub-title" data-aos="fade-up" data-aos-duration="1000">Skills</h1>
+        <div class="skills-container">
+            <div class="skills-row">
+                <div class="skill" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java Logo">
+                    <h3>Java</h3>
+                </div>
+                <div class="skill" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python Logo">
+                    <h3>Python</h3>
+                </div>
+                <div class="skill" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="Firebase Logo">
+                    <h3>Firebase</h3>
+                </div>
+            </div>
+            <div class="skills-row">
+                <div class="skill" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML Logo">
+                    <h3>HTML</h3>
+                </div>
+                <div class="skill" data-aos="zoom-in" data-aos-delay="500">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS Logo">
+                    <h3>CSS</h3>
+                </div>
+                <div class="skill" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP Logo">
+                    <h3>PHP</h3>
+                </div>
+            </div>
+            <div class="skills-row">
+                <div class="skill" data-aos="zoom-in" data-aos-delay="600">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript Logo">
+                    <h3>JavaScript</h3>
+                </div>
+                <div class="skill" data-aos="zoom-in" data-aos-delay="700">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" alt="App Development Logo">
+                    <h3>App Development</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h1 class="sub-title" data-aos="fade-up" data-aos-duration="1000">Contact Me</h1>
+            <div class="contact-row">
+                <!-- Left Info -->
+                <div class="contact-left" data-aos="fade-right" data-aos-duration="1000">
+                    <h2>Let’s Connect</h2>
+                    <p><i class="fa-solid fa-envelope"></i> poojagr4002@gmail.com</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Bengaluru, India</p>
+                    <div class="social-links">
+                        <a href="https://github.com/" target="_blank"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-right" data-aos="fade-left" data-aos-duration="1000">
+                    <form action="https://api.web3forms.com/submit" method="POST">
+                        <input type="hidden" name="access_key" value="23055b57-6918-4e12-83a4-56ab08ea2835">
+                        <input type="hidden" name="subject" value="New Contact Form Message">
+                        <input type="hidden" name="redirect" value="thankyou.html">
+                        
+                        <input type="text" name="name" placeholder="Your Name" required>
+                        <input type="email" name="email" placeholder="Your Email" required>
+                        <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ offset: 0 });
+    </script>
+
+    <script>
+        function hamburg() {
+            document.querySelector(".dropdown").style.transform = "translateY(0)";
+        }
+        function cancel() {
+            document.querySelector(".dropdown").style.transform = "translateY(-500px)";
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+</html>
